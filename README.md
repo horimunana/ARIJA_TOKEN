@@ -22,3 +22,17 @@ This repository contains a Soroban smart contract for a fungible token called **
 - It uses `TokenError` values to prevent invalid actions like negative amounts, insufficient balance, or expired allowances.
 
 Use this README as a quick overview of the ARIJA token contract behavior and its core functions.
+
+# name : hori
+
+# his address :
+
+## Contract adress
+  * CD4X67C4HOGNUJRDPUFB4GEC7O37CQJRY5FF4EMD6ZRBZ4EGVB3OMXR4
+-
+
+
+
+###########
+
+
